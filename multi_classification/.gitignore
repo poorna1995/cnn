@@ -1,0 +1,15 @@
+dataset/
+__pycache__/
+*.pyc
+.env
+.venv/
+env/
+dataset/
+data/
+environment/
+env/
+venv/
+.venv/
+*.h5
+*.pt
+*.pth
