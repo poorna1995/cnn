@@ -1,0 +1,42 @@
+{
+    "image1_cat.png": {
+        "predicted_class": "cat",
+        "class_index": 3,
+        "confidence": 3.5971426963806152
+    },
+    "image2_cat.png": {
+        "predicted_class": "cat",
+        "class_index": 3,
+        "confidence": 2.8494958877563477
+    },
+    "image3_cat.png": {
+        "predicted_class": "dog",
+        "class_index": 5,
+        "confidence": 4.957848072052002
+    },
+    "image4_cat.png": {
+        "predicted_class": "frog",
+        "class_index": 6,
+        "confidence": 4.713868141174316
+    },
+    "image5_frog.png": {
+        "predicted_class": "frog",
+        "class_index": 6,
+        "confidence": 4.000124931335449
+    },
+    "image6_frog.png": {
+        "predicted_class": "frog",
+        "class_index": 6,
+        "confidence": 9.062257766723633
+    },
+    "image_dog.png": {
+        "predicted_class": "deer",
+        "class_index": 4,
+        "confidence": 4.506439208984375
+    },
+    "image_frog.png": {
+        "predicted_class": "frog",
+        "class_index": 6,
+        "confidence": 12.274662017822266
+    }
+}
