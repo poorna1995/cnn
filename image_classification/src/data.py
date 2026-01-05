@@ -24,7 +24,7 @@ def get_datasets_and_loaders(data_dir='./data', batch_size=128, val_split=0.1, n
     full_train = datasets.CIFAR10(root=data_dir, train=True, download=True, transform=train_transform)
     test = datasets.CIFAR10(root=data_dir, train=False, download=True, transform=val_transform)
 
-    # create train/val split from training set
+
     n = len(full_train)
     val_len = int(n * val_split)
     train_len = n - val_len
