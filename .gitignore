@@ -1,0 +1,46 @@
+.venv/
+venv/
+env/
+ENV/
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# PyTorch / ML artifacts
+# =========================
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# ONNX models
+*.onnx
+
+# =========================
+# Datasets / data
+# =========================
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# =========================
+# Logs & outputs
+# =====================
+.venv/
+venv/
+env/
+ENV/
